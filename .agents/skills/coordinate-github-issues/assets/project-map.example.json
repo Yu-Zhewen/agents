@@ -1,0 +1,63 @@
+{
+  "mode": "dry-run",
+  "repository": {
+    "serviceHost": null,
+    "nameWithOwner": null,
+    "id": null,
+    "visibility": "private"
+  },
+  "operatorAccountId": null,
+  "authorizedCommentAuthorIds": [],
+  "coordinator": {
+    "issueNumber": null,
+    "issueId": null,
+    "host": null,
+    "threadId": null
+  },
+  "workstreams": [
+    {
+      "outcome": null,
+      "owner": null,
+      "issueNumber": null,
+      "issueId": null,
+      "host": null,
+      "threadId": null,
+      "executionLocation": null,
+      "chatAccess": null,
+      "historyReference": null,
+      "permittedWork": [],
+      "disabledActions": [],
+      "manualHold": false,
+      "nextActions": [],
+      "doneWhen": null,
+      "jobEvidenceSource": null,
+      "jobEvidenceMaxAgeMinutes": null,
+      "watcherId": null
+    }
+  ],
+  "permissions": {
+    "scheduleChecks": false,
+    "createIssues": false,
+    "manageStatusLabels": false,
+    "relayToExistingChats": false,
+    "wakeIdle": false,
+    "steerActive": false,
+    "publishReplies": false,
+    "publishWorkerQuestions": false,
+    "dispatchWork": false
+  },
+  "monitor": {
+    "scheduleId": null,
+    "intervalMinutes": null,
+    "evidenceMaxAgeMinutes": null,
+    "replyWaitSeconds": null,
+    "unansweredAfterMinutes": null,
+    "firstEventAfterUtc": null,
+    "stopConditions": [
+      "owner stop",
+      "writer identity changed",
+      "repository identity or visibility changed",
+      "all tracked issues closed"
+    ]
+  }
+}

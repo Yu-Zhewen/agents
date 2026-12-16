@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coordinate work through GitHub Issues"
+  short_description: "Route comments to existing chats and track real progress"
+  default_prompt: "Use $coordinate-github-issues to set up a private project with one coordination issue and a tracker per workstream."
