@@ -9,6 +9,7 @@
   "operatorAccountId": null,
   "authorizedCommentAuthorIds": [],
   "coordinator": {
+    "instructionAuthorIds": [],
     "issueNumber": null,
     "issueId": null,
     "host": null,
@@ -17,6 +18,7 @@
   "workstreams": [
     {
       "outcome": null,
+      "instructionAuthorIds": [],
       "owner": null,
       "issueNumber": null,
       "issueId": null,
@@ -44,6 +46,8 @@
     "steerActive": false,
     "publishReplies": false,
     "publishWorkerQuestions": false,
+    "acceptOwnerInstructions": false,
+    "acceptOwnerEdits": false,
     "dispatchWork": false
   },
   "monitor": {
@@ -53,6 +57,7 @@
     "replyWaitSeconds": null,
     "unansweredAfterMinutes": null,
     "firstEventAfterUtc": null,
+    "instructionsAfterUtc": null,
     "stopConditions": [
       "owner stop",
       "writer identity changed",
